@@ -1,0 +1,16 @@
+{
+  "title": "Custom Auth Login",
+  "type": "object",
+  "properties": {
+    "redirectUrl": {
+      "title": "Redirect URL after login",
+      "type": "string",
+      "default": "/account"
+    },
+    "forgotPasswordUrl": {
+      "title": "Forgot password URL",
+      "type": "string",
+      "default": "/login"
+    }
+  }
+}

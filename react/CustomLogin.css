@@ -1,0 +1,178 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+  min-height: 60vh;
+}
+
+.card {
+  width: 100%;
+  max-width: 28rem;
+  padding: 2rem;
+  border: 1px solid #e3e4e6;
+  border-radius: 0.25rem;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #3f3f40;
+}
+
+.subtitle {
+  margin: 0 0 1.5rem;
+  font-size: 0.875rem;
+  color: #727273;
+  line-height: 1.5;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #3f3f40;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #cacbcc;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  color: #3f3f40;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #0f3e99;
+  box-shadow: 0 0 0 2px rgba(15, 62, 153, 0.15);
+}
+
+.error {
+  margin: 0;
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+  background: #ffe6e6;
+  color: #ff4c4c;
+  font-size: 0.875rem;
+}
+
+.success {
+  margin: 0;
+  padding: 0.75rem;
+  border-radius: 0.25rem;
+  background: #eafce3;
+  color: #3f3f40;
+  font-size: 0.875rem;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.buttonPrimary,
+.buttonSecondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  cursor: pointer;
+  border: none;
+}
+
+.buttonPrimary {
+  background: #0f3e99;
+  color: #ffffff;
+}
+
+.buttonPrimary:hover:not(:disabled) {
+  background: #072c75;
+}
+
+.buttonSecondary {
+  background: #eef3f7;
+  color: #0f3e99;
+}
+
+.buttonSecondary:hover:not(:disabled) {
+  background: #dbe9fd;
+}
+
+.buttonPrimary:disabled,
+.buttonSecondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.buttonLink {
+  display: inline-block;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #0f3e99;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  cursor: pointer;
+  text-align: center;
+}
+
+.buttonLink:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.footer {
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.maskedEmail {
+  font-weight: 600;
+  color: #3f3f40;
+}
+
+.spinner {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: customAuthSpin 0.8s linear infinite;
+}
+
+@keyframes customAuthSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 40rem) {
+  .card {
+    padding: 1.5rem 1rem;
+  }
+}

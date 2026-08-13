@@ -1,0 +1,22 @@
+{
+  "store.custom#login": {
+    "blocks": ["flex-layout.row#custom-login-page"]
+  },
+  "flex-layout.row#custom-login-page": {
+    "children": ["flex-layout.col#custom-login-content"]
+  },
+  "flex-layout.col#custom-login-content": {
+    "props": {
+      "blockClass": "custom-login",
+      "horizontalAlign": "center",
+      "verticalAlign": "middle"
+    },
+    "children": ["custom-auth-login"]
+  },
+  "custom-auth-login": {
+    "props": {
+      "redirectUrl": "/account",
+      "forgotPasswordUrl": "/login"
+    }
+  }
+}

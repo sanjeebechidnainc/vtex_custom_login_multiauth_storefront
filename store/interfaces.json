@@ -1,0 +1,5 @@
+{
+  "custom-auth-login": {
+    "component": "CustomLogin"
+  }
+}
